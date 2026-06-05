@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2: Pricing Section</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .main-container{
+            height: 100vh;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+            padding: 20px;
+
+            display: flex;
+            flex-direction: column;
+            gap:2rem
+        }
+
+        .upper-container{
+            /* background-color: red; */
+            /* border: 1px solid red; */
+            text-align: center;
+            padding: 20px;
+        }
+
+        .upper-container h1{
+            font-size: 30px;
+            margin-top: 10px;
+            color: #1a2a4e;
+        }
+        .upper-container p{
+            font-size: 16px;
+            /* margin-top: 10px; */
+            color: #0066cc;
+            font-weight: 800;
+        }
+
+        .lower-container{
+            /* border: 1px solid blue; */
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card-container{
+            height: 60vh;
+            padding: 20px;
+            border-radius: 20px;
+            width: 25vw;
+            background-color: #ffffff;
+            box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+        .card-container:hover{
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .upper-content{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+
+            background: linear-gradient(135deg, #e8f4ff 0%, #d9ecff 100%);
+            text-align: center;
+            border-radius: 20px;
+            padding: 10px;
+            border: 2px solid #0066cc;
+        }
+        .upper-content h1{
+            font-size: 26px;
+            padding-top: 8px;
+            color: #1a2a4e;
+        }
+        .upper-content p{
+            font-size: 16px;
+            color: #4a5568;
+        }
+        .upper-content h2{
+            color: #0066cc;
+        }
+
+        button{
+            background-color: #0066cc;
+            border: none;
+            color: #ffffff;
+            width: 100%;
+            padding: 12px 12px;
+            font-weight: 600;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        button:hover{
+            background-color: #0052a3;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(0, 102, 204, 0.3);
+        }
+
+        .lower-content{
+            margin-top: 40px;
+            padding: 10px;
+            color: #718096;
+
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .lower-content h1{
+            font-size: 22px;
+            color: #1a2a4e;
+        }
+        .lower-content p{
+            color: #718096;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="upper-container">
+            <p>Pricing Plans</p>
+            <h1>Choose the perfect plan for your needs</h1>
+        </div>
+        <div class="lower-container">
+            <div class="card-container">
+                <div class="upper-content">
+                    <h1>Lite</h1>
+                    <p>Ideal for individuals and small teams Ideal for individuals and small teams Ideal for individuals and small teams</p>
+
+                    <h2>$6.99/month</h2>
+                    <p>$83.88 billed annually</p>
+
+                    <button>Choose plan</button>
+                </div>
+                <div class="lower-content">
+                    <h1>For small projects</h1>
+                    <p>800+ design templates</p>
+                    <p>Essential Customization options</p>
+                    <p>800+ design templates</p>
+                    <p>Essential Customization options</p>
+                </div>
+            </div>
+            <div class="card-container">
+                <div class="upper-content">
+                    <h1>Lite</h1>
+                    <p>Ideal for individuals and small teams Ideal for individuals and small teams Ideal for individuals and small teams</p>
+
+                    <h2>$6.99/month</h2>
+                    <p>$83.88 billed annually</p>
+
+                    <button>Choose plan</button>
+                </div>
+                <div class="lower-content">
+                    <h1>For small projects</h1>
+                    <p>800+ design templates</p>
+                    <p>Essential Customization options</p>
+                    <p>800+ design templates</p>
+                    <p>Essential Customization options</p>
+                </div>
+            </div>
+            <div class="card-container">
+                <div class="upper-content">
+                    <h1>Lite</h1>
+                    <p>Ideal for individuals and small teams Ideal for individuals and small teams Ideal for individuals and small teams</p>
+
+                    <h2>$6.99/month</h2>
+                    <p>$83.88 billed annually</p>
+
+                    <button>Choose plan</button>
+                </div>
+                <div class="lower-content">
+                    <h1>For small projects</h1>
+                    <p>800+ design templates</p>
+                    <p>Essential Customization options</p>
+                    <p>800+ design templates</p>
+                    <p>Essential Customization options</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
